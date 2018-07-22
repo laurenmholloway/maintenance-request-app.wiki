@@ -1,0 +1,2 @@
+# Welcome to the maintenance-request-app wiki!
+I'll be using this wiki as a place to document solutions to some of the problems we'll be solving while building this application and learning Ruby on Rails in the process.
